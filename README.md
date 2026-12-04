@@ -15,7 +15,7 @@
 
 <div align="center">
 
- *Passionate learner* and *Developer* who enjoys creating projects and experimenting with modern tools. *Currently* deepening my knowledge in *Java, **OOPs, and **Full-stack Technologies **Rest APIs to enhance my *Problem-solving abilities*.
+ Passionate learner and developer who enjoys building projects and experimenting with modern tools. Currently deepening my knowledge of **Java**, **OOP**, **Full-Stack Development** and **REST APIs** to sharpen my problem-solving skills.
 
 </div>  
 
