@@ -43,7 +43,7 @@ Includes document uploads, email notifications and QR-code verification
       <h3>☕ Java</h3>
       <b>Programming in Java (Silver)</b><br>
       <sub>NPTEL · REPLACE-YEAR</sub><br><br>
-      <a href="REPLACE-WITH-NPTEL-CERTIFICATE-LINK"><img src="https://img.shields.io/badge/VIEW%20CERTIFICATE-F57C00?style=for-the-badge" alt="View NPTEL Java certificate" /></a>
+      <a href="https://drive.google.com/file/d/1swSROB4cJy-RjnWoUU3-HyQjkjRpfwsm/view?usp=drivesdk"><img src="https://img.shields.io/badge/VIEW%20CERTIFICATE-F57C00?style=for-the-badge" alt="View NPTEL Java certificate" /></a>
     </td>
     <td align="center" width="50%">
       <h3>🍃 MongoDB</h3>
