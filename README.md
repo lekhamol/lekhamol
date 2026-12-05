@@ -35,7 +35,26 @@ Uses AI-based smart prioritization of approvals
 Includes document uploads, email notifications and QR-code verification
 <p align="center"> <a href="https://github.com/lekhamol/REPLACE-WITH-EDU-OD-REPO"><img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View source" /></a> </p> <p align="center"> <a href="https://github.com/lekhamol?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" /></a> </p> <br>
 <h2 align="center">🧩 Problem Solving</h2> <p align="center">Building algorithmic thinking and the habit of writing efficient, readable solutions.</p> <table align="center" width="100%"> <tr> <td align="center" width="50%"> <h3>LeetCode</h3> <h1>200+</h1> problems solved<br> <b>Rating: 963</b><br><br> <a href="https://leetcode.com/u/kit28csbs029/"><img src="https://img.shields.io/badge/OPEN%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a> </td> <td align="center" width="50%"> <h3>CodeChef</h3> <h1>300+</h1> problems solved<br> <b>Rating: 922</b><br><br> <a href="https://www.codechef.com/users/kit28csbs029"><img src="https://img.shields.io/badge/OPEN%20PROFILE-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef profile" /></a> </td> </tr> </table> <p align="center"><b>Focus areas:</b> Data Structures & Algorithms · OOP · SQL & Databases · Core CS Fundamentals</p> <br>
-<h2 align="center">🎓 Certifications</h2> <table align="center" width="100%"> <tr> <th>Certification</th> <th>Issuer</th> <th>Issued</th> <th>Credential</th> </tr> <tr> <td><b>Programming in Java (Silver)</b></td> <td>NPTEL</td> <td>REPLACE-YEAR</td> <td><a href="REPLACE-WITH-NPTEL-CERTIFICATE-LINK">View certificate ↗</a></td> </tr> <tr> <td><b>REPLACE-WITH-MONGODB-COURSE-NAME</b></td> <td>REPLACE-WITH-ISSUER</td> <td>REPLACE-YEAR</td> <td><a href="REPLACE-WITH-MONGODB-CERTIFICATE-LINK">View certificate ↗</a></td> </tr> </table> <br>
+
+<h2 align="center">🎓 Certifications</h2>
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <h3>☕ Java</h3>
+      <b>Programming in Java (Silver)</b><br>
+      <sub>NPTEL · REPLACE-YEAR</sub><br><br>
+      <a href="REPLACE-WITH-NPTEL-CERTIFICATE-LINK"><img src="https://img.shields.io/badge/VIEW%20CERTIFICATE-F57C00?style=for-the-badge" alt="View NPTEL Java certificate" /></a>
+    </td>
+    <td align="center" width="50%">
+      <h3>🍃 MongoDB</h3>
+      <b>REPLACE-WITH-MONGODB-COURSE-NAME</b><br>
+      <sub>REPLACE-WITH-ISSUER · REPLACE-YEAR</sub><br><br>
+      <a href="REPLACE-WITH-MONGODB-CERTIFICATE-LINK"><img src="https://img.shields.io/badge/VIEW%20CERTIFICATE-47A248?style=for-the-badge" alt="View MongoDB certificate" /></a>
+    </td>
+  </tr>
+</table>
+<br>
+
 <h2 align="center">📊 GitHub Analytics</h2> <p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=lekhamol&show_icons=true&theme=onedark&hide_border=true&count_private=true&bg_color=0D1117&title_color=0ea5e9&icon_color=0ea5e9" height="200" alt="GitHub stats" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lekhamol&layout=compact&theme=onedark&hide_border=true&langs_count=8&bg_color=0D1117&title_color=0ea5e9" height="200" alt="Top languages" /> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=lekhamol&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" /> </p> <br>
 <h2 align="center">🧭 Learning Roadmap</h2> <table align="center" width="100%"> <tr> <td width="50%" valign="top"> <h3>✅ Done</h3> <ul> <li>C, C++ and Java fundamentals</li> <li>HTML, CSS, JavaScript and React basics</li> <li>Two full-stack projects (ELEVATE-X, EDU-OD)</li> <li>500+ practice problems</li> </ul> </td> <td width="50%" valign="top"> <h3>🎯 Up Next</h3> <ul> <li>Master Java OOP and design principles</li> <li>Build and secure REST APIs with Spring Boot</li> <li>Deeper MySQL and database design</li> <li>Land a Java developer internship</li> </ul> </td> </tr> </table> <br>
 <h2 align="center">📫 Let's Connect</h2> <p align="center"> <b>Open to internships, entry-level Java Developer roles, and collaboration.</b><br> If you have an idea worth building, I'd love to hear it. </p> <p align="center"> <a href="https://github.com/lekhamol"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/lekha-mol-v-0545b3337/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:lekhamol85@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> </p> <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:1e293b,50:2563eb,100:0ea5e9" alt="footer wave" width="100%" />
