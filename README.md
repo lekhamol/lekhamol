@@ -14,8 +14,6 @@
 <br>
 <h2 align="center">🛠️ Technical Skills</h2>
 
-<h2 align="center">🛠️ Technical Skills</h2>
-
 <table align="center" width="100%">
   <tr>
     <th width="22%" align="center">Category</th>
@@ -32,10 +30,15 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><b>🌐 Web Technologies</b></td>
+    <td align="center"><b>🎨 Frontend</b></td>
     <td align="center">
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>⚙️ Backend</b></td>
+    <td align="center">
       <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
     </td>
   </tr>
@@ -67,6 +70,29 @@
     </td>
   </tr>
   <tr>
+    <td align="center"><b>🔌 Hardware & IoT</b></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+      <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE" />
+      <img src="https://img.shields.io/badge/Sensor_Integration-5C2D91?style=for-the-badge" alt="Sensor Integration" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>📡 Sensors</b></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/MPU6050-008080?style=for-the-badge" alt="MPU6050" />
+      <img src="https://img.shields.io/badge/MAX30102-C0392B?style=for-the-badge" alt="MAX30102" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>📶 Communication</b></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Wi--Fi-0078D4?style=for-the-badge&logo=wifi&logoColor=white" alt="Wi-Fi" />
+      <img src="https://img.shields.io/badge/GPS-2E7D32?style=for-the-badge" alt="GPS" />
+      <img src="https://img.shields.io/badge/GSM-E65100?style=for-the-badge" alt="GSM" />
+    </td>
+  </tr>
+  <tr>
     <td align="center"><b>🧰 Developer Tools</b></td>
     <td align="center">
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -78,6 +104,43 @@
   </tr>
 </table>
 
+<br>
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center">
+      <h3>⚙️ ELEVATE-X</h3>
+      <i>Smart Elevator Safety & Digital Twin</i>
+      <br><br>
+      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+      <img src="https://img.shields.io/badge/MySQL%20%2F%20PostgreSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="Database" />
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h2 align="center">Featured Projects</h2>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center">
+      <h3>⚙️ ELEVATE-X</h3>
+      <i>Smart Elevator Safety & Digital Twin</i>
+      <br><br>
+      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+      <img src="https://img.shields.io/badge/MySQL%20%2F%20PostgreSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="Database" />
+    </td>
+  </tr>
+</table>
 <br>
 
 <h2 align="center">🚀 Featured Projects</h2>
