@@ -46,12 +46,13 @@ Includes document uploads, email notifications and QR-code verification
       <a href="https://drive.google.com/file/d/1swSROB4cJy-RjnWoUU3-HyQjkjRpfwsm/view?usp=drivesdk"><img src="https://img.shields.io/badge/VIEW%20CERTIFICATE-F57C00?style=for-the-badge" alt="View NPTEL Java certificate" /></a>
     </td>
     <td align="center" width="50%">
-      <h3>🍃 MongoDB</h3>
-      <b>REPLACE-WITH-MONGODB-COURSE-NAME</b><br>
-      <sub>REPLACE-WITH-ISSUER · REPLACE-YEAR</sub><br><br>
-      <a href="REPLACE-WITH-MONGODB-CERTIFICATE-LINK"><img src="https://img.shields.io/badge/VIEW%20CERTIFICATE-47A248?style=for-the-badge" alt="View MongoDB certificate" /></a>
+      <h3>MongoDB </h3>
+      <b>MONGODB Basics</b><br>
+      <br><br>
+      <a href="https://drive.google.com/drive/folders/1AuUi3qmj4_bphP31to0pW2bpeMiT5anM"><img src="https://img.shields.io/badge/VIEW%20CERTIFICATE-47A248?style=for-the-badge" alt="View MongoDB certificate" /></a>
     </td>
   </tr>
+  <tr>
     </td>
     <td align="center" width="50%">
       <h3>Infosys SpringBoard</h3>
@@ -63,6 +64,8 @@ Includes document uploads, email notifications and QR-code verification
       <b>Python Essentials 1 & 2</b><br>
       <a href="https://drive.google.com/drive/folders/10HOztGBWMiDjKIGhXtwpYtDMvcUQnwfD"><img src="https://img.shields.io/badge/VIEW%20CERTIFICATE-47A248?style=for-the-badge" alt="View MongoDB certificate" /></a>
     </td>
+  </tr>
+  
 </table>
 <br>
 
