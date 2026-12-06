@@ -57,6 +57,11 @@ Includes document uploads, email notifications and QR-code verification
       <b>Java 11 Beyond Basics</b><br>
       <a href="https://drive.google.com/file/d/1Qe9X0GrgTbXQvg6NVwbaY_eD9DXUfTyb/view?usp=drivesdk"><img src="https://img.shields.io/badge/VIEW%20CERTIFICATE-47A248?style=for-the-badge" alt="View MongoDB certificate" /></a>
     </td>
+  <td align="center" width="50%">
+      <h3>CISCO</h3>
+      <b>Python Essentials 1 & 2</b><br>
+      <a href="https://drive.google.com/drive/folders/10HOztGBWMiDjKIGhXtwpYtDMvcUQnwfD"><img src="https://img.shields.io/badge/VIEW%20CERTIFICATE-47A248?style=for-the-badge" alt="View MongoDB certificate" /></a>
+    </td>
   </tr>
 </table>
 <br>
