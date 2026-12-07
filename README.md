@@ -125,55 +125,6 @@
 
 <br>
 
-<h2 align="center">Featured Projects</h2>
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center">
-      <h3>⚙️ ELEVATE-X</h3>
-      <i>Smart Elevator Safety & Digital Twin</i>
-      <br><br>
-      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-      <img src="https://img.shields.io/badge/MySQL%20%2F%20PostgreSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="Database" />
-    </td>
-  </tr>
-</table>
-<br>
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center">
-      <h3>⚙️ ELEVATE-X</h3>
-      <i>Smart Elevator Safety & Digital Twin</i>
-      <br><br>
-      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-      <img src="https://img.shields.io/badge/MySQL%20%2F%20PostgreSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="Database" />
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<br>
-
-<h3 align="center">⚙️ ELEVATE-X</h3>
-<p align="center"><i>Smart Elevator Safety & Digital Twin</i></p>
-<p align="center">
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-<img src="https://img.shields.io/badge/MySQL%20%2F%20PostgreSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="Database" />
 </p>
 
 The problem: Elevator faults are usually discovered only after a breakdown, which risks passenger safety and causes downtime.
