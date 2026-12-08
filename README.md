@@ -7,7 +7,7 @@
 <h2 align="center">About Me</h2> <p align="center"> I'm a computer science student who loves turning ideas into working software.<br> I'm focused on <b>Java</b>, <b>object-oriented design</b>, <b>REST APIs</b> and <b>full-stack development</b>,<br> and I sharpen my problem-solving every day on LeetCode and CodeChef. </p>
 
 <br>
-<h2 align="center">📈 At a Glance</h2> <table align="center" width="100%"> <tr> <td align="center" width="25%"><h1>500+</h1><b>Problems Solved</b><br><sub>LeetCode + CodeChef</sub></td> <td align="center" width="25%"><h1>1353+</h1><b>LeetCode Rating</b></td> <td align="center" width="25%"><h1>1400++</h1><b>CodeChef Rating</b></td> <td align="center" width="25%"><h1>2</h1><b>Full Projects</b><br><sub>ELEVATE-X · EDU-OD</sub></td> </tr> </table>
+<h2 align="center">At a Glance</h2> <table align="center" width="100%"> <tr> <td align="center" width="25%"><h1>500+</h1><b>Problems Solved</b><br><sub>LeetCode + CodeChef</sub></td> <td align="center" width="25%"><h1>1353+</h1><b>LeetCode Rating</b></td> <td align="center" width="25%"><h1>1400++</h1><b>CodeChef Rating</b></td> <td align="center" width="25%"><h1>2</h1><b>Full Projects</b><br><sub>ELEVATE-X · EDU-OD</sub></td> </tr> </table>
 
 
 
